@@ -1,5 +1,7 @@
 # AI Receptionist
 
+[![Tests](https://github.com/jaivikjoshi/Telo/actions/workflows/tests.yml/badge.svg)](https://github.com/jaivikjoshi/Telo/actions/workflows/tests.yml)
+
 AI Receptionist is a production-style MVP for receiving Twilio phone calls, connecting live call events to an AI receptionist pipeline, collecting caller details, answering approved FAQs, escalating sensitive calls, and saving transcripts and summaries for a business dashboard.
 
 ## Architecture
